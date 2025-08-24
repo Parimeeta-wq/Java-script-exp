@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>   
+  <title> Live Character Counter</title>
+  <style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI',sans-serif;
+    }
+      body{
+        background-color:black;
+         color:aqua;
+      }
+      header{
+        background-color:black;
+        padding: 20px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 4px 10px  rgba(0, 0, 0, 0.5);
+
+      }
+              
+  </style>
+  <head>
+    <body>
+        <h1> Live Character Counter</h1>
+        <textarea id ="textInput" placeholder="Start Typing....."></textarea>
+        <div class="counter">Characters:<span id="charCount">0</span></div>
+         
+        <!--  <script></script> Use for inbuilt Java script -->
+
+        <script>
+             const textarea = document.getElementById("textInput");    
+             const counter = document.getElementById("charCount");
+
+            
+            //  Use for the text input 
+             
+
+             textarea.addEventListener("input",() =>{
+                counter.textContent = textarea.value.length;
+             });
+
+             
+
+        </script> 
+    </body>
+  </head>
